@@ -309,6 +309,6 @@
   ```
 
 - state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：
-```text
-バケット simplechat-tfstate-xxxxxxxxxxxx-us-east-1 を削除しました。
-```
+  ```text
+  バケット simplechat-tfstate-xxxxxxxxxxxx-us-east-1 を削除しました。
+  ```
